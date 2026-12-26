@@ -1,0 +1,49 @@
+{
+ "prior_nmse_db": -20.762041437363095,
+ "field_nmse_db": {
+  "0": -34.16614881803063,
+  "1": -33.91378156438024,
+  "2": -34.16973836345752
+ },
+ "field_val_nmse_db": {
+  "0": -34.11129730280559,
+  "1": -33.994149023575176,
+  "2": -34.210810491123844
+ },
+ "mp_rows": {
+  "2": {
+   "val_nmse_db": -28.626820705097643,
+   "test_nmse_db": -28.32984444497746
+  },
+  "4": {
+   "val_nmse_db": -29.965243098013445,
+   "test_nmse_db": -30.022485767454427
+  },
+  "8": {
+   "val_nmse_db": -31.198217102097388,
+   "test_nmse_db": -31.22988640202248
+  },
+  "16": {
+   "val_nmse_db": -33.77255087704548,
+   "test_nmse_db": -33.882760229190154
+  },
+  "32": {
+   "val_nmse_db": -34.84830010965451,
+   "test_nmse_db": -35.03225528532087
+  },
+  "64": {
+   "val_nmse_db": -34.822152019609895,
+   "test_nmse_db": -35.00885606445976
+  }
+ },
+ "mp_selected_depth": 32,
+ "mp_selected_test_nmse_db": -35.03225528532087,
+ "n_samples": {
+  "train": 23040,
+  "val": 7680,
+  "test": 7680
+ },
+ "K": 3,
+ "L": 32,
+ "note": "MP depth and the field checkpoint are selected on the validation split; test is scored once."
+}

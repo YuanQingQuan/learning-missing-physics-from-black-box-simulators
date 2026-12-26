@@ -1,0 +1,17 @@
+[
+ {
+  "exp": "exp4",
+  "seed": 2,
+  "scheme": "additive-B12",
+  "order": 0,
+  "nsub": 12,
+  "h": 0.0016666666666666668,
+  "stride_fine": 1,
+  "prior_calls": 12,
+  "net_calls": 12,
+  "one_step": 7.645617071237101e-05,
+  "rollout": 0.0005416543795703238,
+  "seconds": 130.01408123970032,
+  "gpu": false
+ }
+]

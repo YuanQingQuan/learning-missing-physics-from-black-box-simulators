@@ -1,0 +1,81 @@
+{
+  "r1_q95": 0.003914055584968426,
+  "tau_lo": 0.009785138962421065,
+  "tau_hi": 0.01957027792484213,
+  "multisine": {
+    "F16Data_FullMSine_Level2_Validation.csv": {
+      "base": 0.19604986906051636,
+      "ungated_med": 0.34356698393821716,
+      "gated_med": 0.19604986906051636,
+      "ungated_gain_med": 0.570630701510514,
+      "gated_gain_med": 1.0,
+      "alpha_mean": 0.0,
+      "alpha_med": 0.0
+    },
+    "F16Data_FullMSine_Level4_Validation.csv": {
+      "base": 2.9338531494140625,
+      "ungated_med": 0.48037800192832947,
+      "gated_med": 0.48143911361694336,
+      "ungated_gain_med": 6.107384471472493,
+      "gated_gain_med": 6.0939235438780335,
+      "alpha_mean": 0.8683642596259773,
+      "alpha_med": 1.0
+    },
+    "F16Data_FullMSine_Level6_Validation.csv": {
+      "base": 4.081642150878906,
+      "ungated_med": 0.6399851441383362,
+      "gated_med": 0.6409269571304321,
+      "ungated_gain_med": 6.3777139020536975,
+      "gated_gain_med": 6.368342141752465,
+      "alpha_mean": 0.9953174461006061,
+      "alpha_med": 1.0
+    },
+    "F16Data_FullMSine_Level7.csv": {
+      "base": 4.478842735290527,
+      "ungated_med": 0.6854543089866638,
+      "gated_med": 0.7157437801361084,
+      "ungated_gain_med": 6.534122955491797,
+      "gated_gain_med": 6.257606226684659,
+      "alpha_mean": 0.9990284826127956,
+      "alpha_med": 1.0
+    }
+  },
+  "sinesweep": {
+    "F16Data_SineSw_Level2_Validation.csv": {
+      "base": 0.18598608672618866,
+      "ungated_med": 0.3991312086582184,
+      "gated_med": 0.2075839340686798,
+      "ungated_gain_med": 0.46597730944525345,
+      "gated_gain_med": 0.895956074638486,
+      "alpha_mean": 0.01190642180732846,
+      "alpha_med": 0.0
+    },
+    "F16Data_SineSw_Level4_Validation.csv": {
+      "base": 2.8196675777435303,
+      "ungated_med": 0.5636802911758423,
+      "gated_med": 0.5174071192741394,
+      "ungated_gain_med": 5.002246170185723,
+      "gated_gain_med": 5.44961109483609,
+      "alpha_mean": 0.08728474411000656,
+      "alpha_med": 0.0
+    },
+    "F16Data_SineSw_Level6_Validation.csv": {
+      "base": 3.9024198055267334,
+      "ungated_med": 0.7745153307914734,
+      "gated_med": 0.7583836913108826,
+      "ungated_gain_med": 5.0385313890931895,
+      "gated_gain_med": 5.145706388782328,
+      "alpha_mean": 0.24179635138029057,
+      "alpha_med": 0.0
+    },
+    "F16Data_SineSw_Level7.csv": {
+      "base": 4.5639328956604,
+      "ungated_med": 0.9569154977798462,
+      "gated_med": 0.9452044367790222,
+      "ungated_gain_med": 4.769421026463934,
+      "gated_gain_med": 4.8285140421186945,
+      "alpha_mean": 0.33757071811562833,
+      "alpha_med": 0.0
+    }
+  }
+}

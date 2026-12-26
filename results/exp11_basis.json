@@ -1,0 +1,200 @@
+[
+ {
+  "seed": 0,
+  "convention": "rated",
+  "epochs": 6000,
+  "selected_degree": 5,
+  "selection_validation_rmse": 0.025548604023200312,
+  "selected": {
+   "degree": 5,
+   "struct_c150": 0.0011461591750731557,
+   "struct_18": 0.03625021499794474,
+   "mlp_c150": 0.000902890516503221,
+   "mlp_18": 0.027977138721523218,
+   "mlp_train_rmse": 0.00855375289634168,
+   "wins_vs_prior": 18,
+   "selected": true
+  },
+  "rows": [
+   {
+    "degree": 1,
+    "struct_c150": 0.004621602170784996,
+    "struct_18": 0.06873488223230396,
+    "mlp_c150": 0.0018956792697486778,
+    "mlp_18": 0.031248199374316697,
+    "mlp_train_rmse": 0.013998943537676724,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 2,
+    "struct_c150": 0.003018422839511911,
+    "struct_18": 0.056114114292497845,
+    "mlp_c150": 0.0013118271572821738,
+    "mlp_18": 0.019340590984684002,
+    "mlp_train_rmse": 0.01260530692218689,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 3,
+    "struct_c150": 0.001401179707937389,
+    "struct_18": 0.03574901952009322,
+    "mlp_c150": 0.0008374758387233207,
+    "mlp_18": 0.02486998935034347,
+    "mlp_train_rmse": 0.012545587176800361,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 5,
+    "struct_c150": 0.0011461591750731557,
+    "struct_18": 0.03625021499794474,
+    "mlp_c150": 0.000902890516503221,
+    "mlp_18": 0.027977138721523218,
+    "mlp_train_rmse": 0.00855375289634168,
+    "wins_vs_prior": 18,
+    "selected": true
+   }
+  ],
+  "reference": {
+   "v4_full_c150": 0.0019084,
+   "v4_full_18": 0.0303,
+   "ani4_c150": 0.00099,
+   "polyV5_oracle_c150": 0.000237
+  },
+  "note": "degree chosen on validation cycles 134-149; test numbers for every degree are shown for transparency but only the selected row is a valid result.  Normalisation uses the test cycle's own vb statistics, which are observable."
+ },
+ {
+  "seed": 1,
+  "convention": "rated",
+  "epochs": 6000,
+  "selected_degree": 5,
+  "selection_validation_rmse": 0.025548604023200312,
+  "selected": {
+   "degree": 5,
+   "struct_c150": 0.0011461591750731557,
+   "struct_18": 0.03625021499794474,
+   "mlp_c150": 0.0006773132385036215,
+   "mlp_18": 0.02129654051152556,
+   "mlp_train_rmse": 0.00849689848803863,
+   "wins_vs_prior": 18,
+   "selected": true
+  },
+  "rows": [
+   {
+    "degree": 1,
+    "struct_c150": 0.004621602170784996,
+    "struct_18": 0.06873488223230396,
+    "mlp_c150": 0.0015379660066625112,
+    "mlp_18": 0.021057502959529722,
+    "mlp_train_rmse": 0.015110097365106382,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 2,
+    "struct_c150": 0.003018422839511911,
+    "struct_18": 0.056114114292497845,
+    "mlp_c150": 0.000872696519236569,
+    "mlp_18": 0.011961245998580419,
+    "mlp_train_rmse": 0.013225534918345569,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 3,
+    "struct_c150": 0.001401179707937389,
+    "struct_18": 0.03574901952009322,
+    "mlp_c150": 0.0010980038297507078,
+    "mlp_18": 0.026016128585737177,
+    "mlp_train_rmse": 0.011221082519499801,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 5,
+    "struct_c150": 0.0011461591750731557,
+    "struct_18": 0.03625021499794474,
+    "mlp_c150": 0.0006773132385036215,
+    "mlp_18": 0.02129654051152556,
+    "mlp_train_rmse": 0.00849689848803863,
+    "wins_vs_prior": 18,
+    "selected": true
+   }
+  ],
+  "reference": {
+   "v4_full_c150": 0.0019084,
+   "v4_full_18": 0.0303,
+   "ani4_c150": 0.00099,
+   "polyV5_oracle_c150": 0.000237
+  },
+  "note": "degree chosen on validation cycles 134-149; test numbers for every degree are shown for transparency but only the selected row is a valid result.  Normalisation uses the test cycle's own vb statistics, which are observable."
+ },
+ {
+  "seed": 2,
+  "convention": "rated",
+  "epochs": 6000,
+  "selected_degree": 5,
+  "selection_validation_rmse": 0.025548604023200312,
+  "selected": {
+   "degree": 5,
+   "struct_c150": 0.0011461591750731557,
+   "struct_18": 0.03625021499794474,
+   "mlp_c150": 0.00106679316633868,
+   "mlp_18": 0.03227750406681023,
+   "mlp_train_rmse": 0.010298782388606908,
+   "wins_vs_prior": 18,
+   "selected": true
+  },
+  "rows": [
+   {
+    "degree": 1,
+    "struct_c150": 0.004621602170784996,
+    "struct_18": 0.06873488223230396,
+    "mlp_c150": 0.0018795908040959205,
+    "mlp_18": 0.03326813592799291,
+    "mlp_train_rmse": 0.013650000435209258,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 2,
+    "struct_c150": 0.003018422839511911,
+    "struct_18": 0.056114114292497845,
+    "mlp_c150": 0.001552894754338121,
+    "mlp_18": 0.02767962114746877,
+    "mlp_train_rmse": 0.015106205257475773,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 3,
+    "struct_c150": 0.001401179707937389,
+    "struct_18": 0.03574901952009322,
+    "mlp_c150": 0.0007033238356335818,
+    "mlp_18": 0.015486162578813165,
+    "mlp_train_rmse": 0.01050809335934406,
+    "wins_vs_prior": 18,
+    "selected": false
+   },
+   {
+    "degree": 5,
+    "struct_c150": 0.0011461591750731557,
+    "struct_18": 0.03625021499794474,
+    "mlp_c150": 0.00106679316633868,
+    "mlp_18": 0.03227750406681023,
+    "mlp_train_rmse": 0.010298782388606908,
+    "wins_vs_prior": 18,
+    "selected": true
+   }
+  ],
+  "reference": {
+   "v4_full_c150": 0.0019084,
+   "v4_full_18": 0.0303,
+   "ani4_c150": 0.00099,
+   "polyV5_oracle_c150": 0.000237
+  },
+  "note": "degree chosen on validation cycles 134-149; test numbers for every degree are shown for transparency but only the selected row is a valid result.  Normalisation uses the test cycle's own vb statistics, which are observable."
+ }
+]

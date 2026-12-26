@@ -1,0 +1,1423 @@
+{
+ "n_records": 96,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "exps": [
+  "exp1",
+  "exp2",
+  "exp3",
+  "exp4"
+ ],
+ "paired_rows": [
+  {
+   "exp": "exp1",
+   "seed": 0,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.000490068602854588,
+   "budget_additive_rollout": 0.0022098958635427567,
+   "ratio_vs_budget_matched_additive": 0.22176094853127737,
+   "ratio_vs_shipped_b1": 0.17161296024638054
+  },
+  {
+   "exp": "exp1",
+   "seed": 0,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.0008410581150336108,
+   "budget_additive_rollout": 0.0002470236847618319,
+   "ratio_vs_budget_matched_additive": 3.4047671009543787,
+   "ratio_vs_shipped_b1": 0.2945229953917002
+  },
+  {
+   "exp": "exp1",
+   "seed": 0,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.00022676668747527204,
+   "budget_additive_rollout": 0.0007839280326202693,
+   "ratio_vs_budget_matched_additive": 0.28926977737651166,
+   "ratio_vs_shipped_b1": 0.0794094996011086
+  },
+  {
+   "exp": "exp1",
+   "seed": 0,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.0010874024501978856,
+   "budget_additive_rollout": 0.0002470236847618319,
+   "ratio_vs_budget_matched_additive": 4.402016961435522,
+   "ratio_vs_shipped_b1": 0.3807882250987576
+  },
+  {
+   "exp": "exp1",
+   "seed": 1,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.0019836352240624956,
+   "budget_additive_rollout": 0.006171013334056309,
+   "ratio_vs_budget_matched_additive": 0.32144400225410297,
+   "ratio_vs_shipped_b1": 0.159314018670241
+  },
+  {
+   "exp": "exp1",
+   "seed": 1,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.0009234358321352771,
+   "budget_additive_rollout": 0.001580201474960381,
+   "ratio_vs_budget_matched_additive": 0.5843785408176699,
+   "ratio_vs_shipped_b1": 0.07416498336840086
+  },
+  {
+   "exp": "exp1",
+   "seed": 1,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.0008996166213112086,
+   "budget_additive_rollout": 0.001605805837713649,
+   "ratio_vs_budget_matched_additive": 0.5602275195313061,
+   "ratio_vs_shipped_b1": 0.07225196319619176
+  },
+  {
+   "exp": "exp1",
+   "seed": 1,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.0003251713959168918,
+   "budget_additive_rollout": 0.001580201474960381,
+   "ratio_vs_budget_matched_additive": 0.20577844095800793,
+   "ratio_vs_shipped_b1": 0.026115871109626907
+  },
+  {
+   "exp": "exp1",
+   "seed": 2,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.001078401689496944,
+   "budget_additive_rollout": 0.006591464829959655,
+   "ratio_vs_budget_matched_additive": 0.1636057716025991,
+   "ratio_vs_shipped_b1": 0.07808032182768003
+  },
+  {
+   "exp": "exp1",
+   "seed": 2,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.0005603396640046335,
+   "budget_additive_rollout": 0.0018248795727076612,
+   "ratio_vs_budget_matched_additive": 0.30705569418656525,
+   "ratio_vs_shipped_b1": 0.04057069061038397
+  },
+  {
+   "exp": "exp1",
+   "seed": 2,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.00031902579183150267,
+   "budget_additive_rollout": 0.0016040122788295937,
+   "ratio_vs_budget_matched_additive": 0.19889236263470972,
+   "ratio_vs_shipped_b1": 0.02309866234459824
+  },
+  {
+   "exp": "exp1",
+   "seed": 2,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.001839889450508074,
+   "budget_additive_rollout": 0.0018248795727076612,
+   "ratio_vs_budget_matched_additive": 1.008225133332027,
+   "ratio_vs_shipped_b1": 0.1332148881276682
+  },
+  {
+   "exp": "exp2",
+   "seed": 0,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.005938989822451146,
+   "budget_additive_rollout": 0.005889280701950151,
+   "ratio_vs_budget_matched_additive": 1.0084406098158192,
+   "ratio_vs_shipped_b1": 0.7542948409440355
+  },
+  {
+   "exp": "exp2",
+   "seed": 0,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.005398778538349411,
+   "budget_additive_rollout": 0.0062141494586791515,
+   "ratio_vs_budget_matched_additive": 0.8687880094047413,
+   "ratio_vs_shipped_b1": 0.6856840844350244
+  },
+  {
+   "exp": "exp2",
+   "seed": 0,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.005991465031437469,
+   "budget_additive_rollout": 0.007722315877506395,
+   "ratio_vs_budget_matched_additive": 0.7758637598455977,
+   "ratio_vs_shipped_b1": 0.7609595736004567
+  },
+  {
+   "exp": "exp2",
+   "seed": 0,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.006062123234365017,
+   "budget_additive_rollout": 0.0062141494586791515,
+   "ratio_vs_budget_matched_additive": 0.9755354734666378,
+   "ratio_vs_shipped_b1": 0.769933678546242
+  },
+  {
+   "exp": "exp2",
+   "seed": 1,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.018270439988698473,
+   "budget_additive_rollout": 0.016920231299368996,
+   "ratio_vs_budget_matched_additive": 1.0797984770680902,
+   "ratio_vs_shipped_b1": 1.3082004639780833
+  },
+  {
+   "exp": "exp2",
+   "seed": 1,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.012601953997298689,
+   "budget_additive_rollout": 0.014137000618845026,
+   "ratio_vs_budget_matched_additive": 0.8914163857713866,
+   "ratio_vs_shipped_b1": 0.9023253997437534
+  },
+  {
+   "exp": "exp2",
+   "seed": 1,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.014679460731811216,
+   "budget_additive_rollout": 0.014888656194372855,
+   "ratio_vs_budget_matched_additive": 0.9859493388905908,
+   "ratio_vs_shipped_b1": 1.0510790846954035
+  },
+  {
+   "exp": "exp2",
+   "seed": 1,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.013202697012392078,
+   "budget_additive_rollout": 0.014137000618845026,
+   "ratio_vs_budget_matched_additive": 0.9339107614377908,
+   "ratio_vs_shipped_b1": 0.9453398149172737
+  },
+  {
+   "exp": "exp2",
+   "seed": 2,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.0036272587363985432,
+   "budget_additive_rollout": 0.0023821056940028424,
+   "ratio_vs_budget_matched_additive": 1.5227110810114268,
+   "ratio_vs_shipped_b1": 1.6971750494166724
+  },
+  {
+   "exp": "exp2",
+   "seed": 2,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.0035104814307922363,
+   "budget_additive_rollout": 0.002206933180066549,
+   "ratio_vs_budget_matched_additive": 1.5906604977892351,
+   "ratio_vs_shipped_b1": 1.6425355699044082
+  },
+  {
+   "exp": "exp2",
+   "seed": 2,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.002494863666474023,
+   "budget_additive_rollout": 0.0030338979176509208,
+   "ratio_vs_budget_matched_additive": 0.8223294699400236,
+   "ratio_vs_shipped_b1": 1.1673334256381203
+  },
+  {
+   "exp": "exp2",
+   "seed": 2,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.0019814446696741345,
+   "budget_additive_rollout": 0.002206933180066549,
+   "ratio_vs_budget_matched_additive": 0.8978272145123964,
+   "ratio_vs_shipped_b1": 0.9271074107356176
+  },
+  {
+   "exp": "exp3",
+   "seed": 0,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.6276584562523341,
+   "budget_additive_rollout": 0.4030042870535132,
+   "ratio_vs_budget_matched_additive": 1.5574485840866255,
+   "ratio_vs_shipped_b1": 1.1610771673542783
+  },
+  {
+   "exp": "exp3",
+   "seed": 0,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.7772947249507938,
+   "budget_additive_rollout": 0.35001747122967186,
+   "ratio_vs_budget_matched_additive": 2.2207312172733067,
+   "ratio_vs_shipped_b1": 1.437882575236848
+  },
+  {
+   "exp": "exp3",
+   "seed": 0,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.971439589962927,
+   "budget_additive_rollout": 0.3127741107463569,
+   "ratio_vs_budget_matched_additive": 3.1058823495487853,
+   "ratio_vs_shipped_b1": 1.797022434947498
+  },
+  {
+   "exp": "exp3",
+   "seed": 0,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.2238474072295179,
+   "budget_additive_rollout": 0.35001747122967186,
+   "ratio_vs_budget_matched_additive": 0.6395320966210724,
+   "ratio_vs_shipped_b1": 0.4140852575419783
+  },
+  {
+   "exp": "exp3",
+   "seed": 1,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.04408439906839667,
+   "budget_additive_rollout": 0.0446962748660538,
+   "ratio_vs_budget_matched_additive": 0.9863103625639763,
+   "ratio_vs_shipped_b1": 0.7310542814760874
+  },
+  {
+   "exp": "exp3",
+   "seed": 1,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.03647780853877313,
+   "budget_additive_rollout": 0.034453260910167656,
+   "ratio_vs_budget_matched_additive": 1.058762148345964,
+   "ratio_vs_shipped_b1": 0.6049137262767491
+  },
+  {
+   "exp": "exp3",
+   "seed": 1,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.060788861592601835,
+   "budget_additive_rollout": 0.06983742785555104,
+   "ratio_vs_budget_matched_additive": 0.8704338555872232,
+   "ratio_vs_shipped_b1": 1.0080654034634917
+  },
+  {
+   "exp": "exp3",
+   "seed": 1,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.03130155301245821,
+   "budget_additive_rollout": 0.034453260910167656,
+   "ratio_vs_budget_matched_additive": 0.9085222177974065,
+   "ratio_vs_shipped_b1": 0.5190755648297544
+  },
+  {
+   "exp": "exp3",
+   "seed": 2,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 17.03368548353719,
+   "budget_additive_rollout": 75.49380791866594,
+   "ratio_vs_budget_matched_additive": 0.22563023316943576,
+   "ratio_vs_shipped_b1": 569.1632497492251
+  },
+  {
+   "exp": "exp3",
+   "seed": 2,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 194.88970837524838,
+   "budget_additive_rollout": 3.3914744001779256,
+   "ratio_vs_budget_matched_additive": 57.46459662647725,
+   "ratio_vs_shipped_b1": 6512.041088743926
+  },
+  {
+   "exp": "exp3",
+   "seed": 2,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 1131.271360349021,
+   "budget_additive_rollout": 22.046654774887447,
+   "ratio_vs_budget_matched_additive": 51.312608280037644,
+   "ratio_vs_shipped_b1": 37800.28018168906
+  },
+  {
+   "exp": "exp3",
+   "seed": 2,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 3.464258923758738,
+   "budget_additive_rollout": 3.3914744001779256,
+   "ratio_vs_budget_matched_additive": 1.0214610269731046,
+   "ratio_vs_shipped_b1": 115.75468320845324
+  },
+  {
+   "exp": "exp4",
+   "seed": 0,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.00024866324661385145,
+   "budget_additive_rollout": 0.0008971096399935052,
+   "ratio_vs_budget_matched_additive": 0.2771826714688426,
+   "ratio_vs_shipped_b1": 0.1278631152864426
+  },
+  {
+   "exp": "exp4",
+   "seed": 0,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.0002112151713912977,
+   "budget_additive_rollout": 0.0003375506763479872,
+   "ratio_vs_budget_matched_additive": 0.625728775532217,
+   "ratio_vs_shipped_b1": 0.1086072436422008
+  },
+  {
+   "exp": "exp4",
+   "seed": 0,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.00017951454925463687,
+   "budget_additive_rollout": 0.00024541565119386903,
+   "ratio_vs_budget_matched_additive": 0.731471478617422,
+   "ratio_vs_shipped_b1": 0.09230672332764768
+  },
+  {
+   "exp": "exp4",
+   "seed": 0,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.0001937214126986746,
+   "budget_additive_rollout": 0.0003375506763479872,
+   "ratio_vs_budget_matched_additive": 0.573903198164425,
+   "ratio_vs_shipped_b1": 0.09961191958459446
+  },
+  {
+   "exp": "exp4",
+   "seed": 1,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.00014751258886771412,
+   "budget_additive_rollout": 0.0007760495178374029,
+   "ratio_vs_budget_matched_additive": 0.19008141294744135,
+   "ratio_vs_shipped_b1": 0.10138889813618308
+  },
+  {
+   "exp": "exp4",
+   "seed": 1,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.00012812847520071515,
+   "budget_additive_rollout": 0.0006021061806262345,
+   "ratio_vs_budget_matched_additive": 0.21280046497355692,
+   "ratio_vs_shipped_b1": 0.08806573744102358
+  },
+  {
+   "exp": "exp4",
+   "seed": 1,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.0001665538639363241,
+   "budget_additive_rollout": 0.00030897246751343294,
+   "ratio_vs_budget_matched_additive": 0.5390572994310018,
+   "ratio_vs_shipped_b1": 0.11447641773795506
+  },
+  {
+   "exp": "exp4",
+   "seed": 1,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.00014416327419349768,
+   "budget_additive_rollout": 0.0006021061806262345,
+   "ratio_vs_budget_matched_additive": 0.23943164649722964,
+   "ratio_vs_shipped_b1": 0.09908683478730726
+  },
+  {
+   "exp": "exp4",
+   "seed": 2,
+   "scheme": "Psi2",
+   "order": 2,
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": 0.00014627151820301057,
+   "budget_additive_rollout": 0.001464784233114737,
+   "ratio_vs_budget_matched_additive": 0.09985874704015406,
+   "ratio_vs_shipped_b1": 0.06815481054838281
+  },
+  {
+   "exp": "exp4",
+   "seed": 2,
+   "scheme": "Psi4",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": 0.00018156474260627947,
+   "budget_additive_rollout": 0.0005310112341931707,
+   "ratio_vs_budget_matched_additive": 0.34192260147217535,
+   "ratio_vs_shipped_b1": 0.08459959113449725
+  },
+  {
+   "exp": "exp4",
+   "seed": 2,
+   "scheme": "Psi6",
+   "order": 6,
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": 0.00020535201594464074,
+   "budget_additive_rollout": 0.0005416543795703238,
+   "ratio_vs_budget_matched_additive": 0.37912001396082057,
+   "ratio_vs_shipped_b1": 0.09568320555072637
+  },
+  {
+   "exp": "exp4",
+   "seed": 2,
+   "scheme": "Psi4-field",
+   "order": 4,
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": 0.00014382198966059095,
+   "budget_additive_rollout": 0.0005310112341931707,
+   "ratio_vs_budget_matched_additive": 0.270845474444843,
+   "ratio_vs_shipped_b1": 0.06701345947886181
+  }
+ ],
+ "aggregate": [
+  {
+   "exp": "exp1",
+   "scheme": "Psi2",
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": {
+    "n": 3,
+    "median": 0.001078401689496944,
+    "mean": 0.0011840351721380093,
+    "min": 0.000490068602854588,
+    "max": 0.0019836352240624956,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.22176094853127737,
+    "mean": 0.23560357412932648,
+    "min": 0.1636057716025991,
+    "max": 0.32144400225410297,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.159314018670241,
+    "mean": 0.13633576691476718,
+    "min": 0.07808032182768003,
+    "max": 0.17161296024638054,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.22176094853127737
+    },
+    {
+     "seed": 1,
+     "ratio": 0.32144400225410297
+    },
+    {
+     "seed": 2,
+     "ratio": 0.1636057716025991
+    }
+   ]
+  },
+  {
+   "exp": "exp1",
+   "scheme": "Psi4",
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": {
+    "n": 3,
+    "median": 0.0008410581150336108,
+    "mean": 0.0007749445370578404,
+    "min": 0.0005603396640046335,
+    "max": 0.0009234358321352771,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.5843785408176699,
+    "mean": 1.4320671119862047,
+    "min": 0.30705569418656525,
+    "max": 3.4047671009543787,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 2,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.07416498336840086,
+    "mean": 0.13641955645682835,
+    "min": 0.04057069061038397,
+    "max": 0.2945229953917002,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 3.4047671009543787
+    },
+    {
+     "seed": 1,
+     "ratio": 0.5843785408176699
+    },
+    {
+     "seed": 2,
+     "ratio": 0.30705569418656525
+    }
+   ]
+  },
+  {
+   "exp": "exp1",
+   "scheme": "Psi6",
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": {
+    "n": 3,
+    "median": 0.00031902579183150267,
+    "mean": 0.0004818030335393278,
+    "min": 0.00022676668747527204,
+    "max": 0.0008996166213112086,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.28926977737651166,
+    "mean": 0.34946321984750917,
+    "min": 0.19889236263470972,
+    "max": 0.5602275195313061,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.07225196319619176,
+    "mean": 0.058253375047299535,
+    "min": 0.02309866234459824,
+    "max": 0.0794094996011086,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.28926977737651166
+    },
+    {
+     "seed": 1,
+     "ratio": 0.5602275195313061
+    },
+    {
+     "seed": 2,
+     "ratio": 0.19889236263470972
+    }
+   ]
+  },
+  {
+   "exp": "exp1",
+   "scheme": "Psi4-field",
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": {
+    "n": 3,
+    "median": 0.0010874024501978856,
+    "mean": 0.001084154432207617,
+    "min": 0.0003251713959168918,
+    "max": 0.001839889450508074,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 1.008225133332027,
+    "mean": 1.8720068452418523,
+    "min": 0.20577844095800793,
+    "max": 4.402016961435522,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 1,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.1332148881276682,
+    "mean": 0.1800396614453509,
+    "min": 0.026115871109626907,
+    "max": 0.3807882250987576,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 4.402016961435522
+    },
+    {
+     "seed": 1,
+     "ratio": 0.20577844095800793
+    },
+    {
+     "seed": 2,
+     "ratio": 1.008225133332027
+    }
+   ]
+  },
+  {
+   "exp": "exp2",
+   "scheme": "Psi2",
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": {
+    "n": 3,
+    "median": 0.005938989822451146,
+    "mean": 0.009278896182516054,
+    "min": 0.0036272587363985432,
+    "max": 0.018270439988698473,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 1.0797984770680902,
+    "mean": 1.203650055965112,
+    "min": 1.0084406098158192,
+    "max": 1.5227110810114268,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 0,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 1.3082004639780833,
+    "mean": 1.2532234514462637,
+    "min": 0.7542948409440355,
+    "max": 1.6971750494166724,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 1,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 1.0084406098158192
+    },
+    {
+     "seed": 1,
+     "ratio": 1.0797984770680902
+    },
+    {
+     "seed": 2,
+     "ratio": 1.5227110810114268
+    }
+   ]
+  },
+  {
+   "exp": "exp2",
+   "scheme": "Psi4",
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": {
+    "n": 3,
+    "median": 0.005398778538349411,
+    "mean": 0.007170404655480112,
+    "min": 0.0035104814307922363,
+    "max": 0.012601953997298689,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.8914163857713866,
+    "mean": 1.1169549643217878,
+    "min": 0.8687880094047413,
+    "max": 1.5906604977892351,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 2,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.9023253997437534,
+    "mean": 1.076848351361062,
+    "min": 0.6856840844350244,
+    "max": 1.6425355699044082,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 2,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.8687880094047413
+    },
+    {
+     "seed": 1,
+     "ratio": 0.8914163857713866
+    },
+    {
+     "seed": 2,
+     "ratio": 1.5906604977892351
+    }
+   ]
+  },
+  {
+   "exp": "exp2",
+   "scheme": "Psi6",
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": {
+    "n": 3,
+    "median": 0.005991465031437469,
+    "mean": 0.007721929809907569,
+    "min": 0.002494863666474023,
+    "max": 0.014679460731811216,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.8223294699400236,
+    "mean": 0.8613808562254041,
+    "min": 0.7758637598455977,
+    "max": 0.9859493388905908,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 1.0510790846954035,
+    "mean": 0.9931240279779935,
+    "min": 0.7609595736004567,
+    "max": 1.1673334256381203,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 1,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.7758637598455977
+    },
+    {
+     "seed": 1,
+     "ratio": 0.9859493388905908
+    },
+    {
+     "seed": 2,
+     "ratio": 0.8223294699400236
+    }
+   ]
+  },
+  {
+   "exp": "exp2",
+   "scheme": "Psi4-field",
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": {
+    "n": 3,
+    "median": 0.006062123234365017,
+    "mean": 0.007082088305477076,
+    "min": 0.0019814446696741345,
+    "max": 0.013202697012392078,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.9339107614377908,
+    "mean": 0.9357578164722751,
+    "min": 0.8978272145123964,
+    "max": 0.9755354734666378,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.9271074107356176,
+    "mean": 0.8807936347330444,
+    "min": 0.769933678546242,
+    "max": 0.9453398149172737,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.9755354734666378
+    },
+    {
+     "seed": 1,
+     "ratio": 0.9339107614377908
+    },
+    {
+     "seed": 2,
+     "ratio": 0.8978272145123964
+    }
+   ]
+  },
+  {
+   "exp": "exp3",
+   "scheme": "Psi2",
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": {
+    "n": 3,
+    "median": 0.6276584562523341,
+    "mean": 5.901809446285974,
+    "min": 0.04408439906839667,
+    "max": 17.03368548353719,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.9863103625639763,
+    "mean": 0.9231297266066791,
+    "min": 0.22563023316943576,
+    "max": 1.5574485840866255,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 2,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 1.1610771673542783,
+    "mean": 190.35179373268514,
+    "min": 0.7310542814760874,
+    "max": 569.1632497492251,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 1,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 1.5574485840866255
+    },
+    {
+     "seed": 1,
+     "ratio": 0.9863103625639763
+    },
+    {
+     "seed": 2,
+     "ratio": 0.22563023316943576
+    }
+   ]
+  },
+  {
+   "exp": "exp3",
+   "scheme": "Psi4",
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": {
+    "n": 3,
+    "median": 0.7772947249507938,
+    "mean": 65.23449363624599,
+    "min": 0.03647780853877313,
+    "max": 194.88970837524838,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 2.2207312172733067,
+    "mean": 20.248029997365506,
+    "min": 1.058762148345964,
+    "max": 57.46459662647725,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 0,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 1.437882575236848,
+    "mean": 2171.3612950151464,
+    "min": 0.6049137262767491,
+    "max": 6512.041088743926,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 1,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 2.2207312172733067
+    },
+    {
+     "seed": 1,
+     "ratio": 1.058762148345964
+    },
+    {
+     "seed": 2,
+     "ratio": 57.46459662647725
+    }
+   ]
+  },
+  {
+   "exp": "exp3",
+   "scheme": "Psi6",
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": {
+    "n": 3,
+    "median": 0.971439589962927,
+    "mean": 377.4345296001922,
+    "min": 0.060788861592601835,
+    "max": 1131.271360349021,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 3.1058823495487853,
+    "mean": 18.429641495057883,
+    "min": 0.8704338555872232,
+    "max": 51.312608280037644,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 1,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 1.797022434947498,
+    "mean": 12601.028423175823,
+    "min": 1.0080654034634917,
+    "max": 37800.28018168906,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 0,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 3.1058823495487853
+    },
+    {
+     "seed": 1,
+     "ratio": 0.8704338555872232
+    },
+    {
+     "seed": 2,
+     "ratio": 51.312608280037644
+    }
+   ]
+  },
+  {
+   "exp": "exp3",
+   "scheme": "Psi4-field",
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": {
+    "n": 3,
+    "median": 0.2238474072295179,
+    "mean": 1.239802628000238,
+    "min": 0.03130155301245821,
+    "max": 3.464258923758738,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.9085222177974065,
+    "mean": 0.8565051137971945,
+    "min": 0.6395320966210724,
+    "max": 1.0214610269731046,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 2,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.5190755648297544,
+    "mean": 38.89594801027499,
+    "min": 0.4140852575419783,
+    "max": 115.75468320845324,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 2,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.6395320966210724
+    },
+    {
+     "seed": 1,
+     "ratio": 0.9085222177974065
+    },
+    {
+     "seed": 2,
+     "ratio": 1.0214610269731046
+    }
+   ]
+  },
+  {
+   "exp": "exp4",
+   "scheme": "Psi2",
+   "prior_calls": 2,
+   "net_calls": 1,
+   "rollout": {
+    "n": 3,
+    "median": 0.00014751258886771412,
+    "mean": 0.0001808157845615254,
+    "min": 0.00014627151820301057,
+    "max": 0.00024866324661385145,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.19008141294744135,
+    "mean": 0.18904094381881267,
+    "min": 0.09985874704015406,
+    "max": 0.2771826714688426,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.10138889813618308,
+    "mean": 0.09913560799033616,
+    "min": 0.06815481054838281,
+    "max": 0.1278631152864426,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.2771826714688426
+    },
+    {
+     "seed": 1,
+     "ratio": 0.19008141294744135
+    },
+    {
+     "seed": 2,
+     "ratio": 0.09985874704015406
+    }
+   ]
+  },
+  {
+   "exp": "exp4",
+   "scheme": "Psi4",
+   "prior_calls": 6,
+   "net_calls": 3,
+   "rollout": {
+    "n": 3,
+    "median": 0.00018156474260627947,
+    "mean": 0.0001736361297327641,
+    "min": 0.00012812847520071515,
+    "max": 0.0002112151713912977,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.34192260147217535,
+    "mean": 0.3934839473259831,
+    "min": 0.21280046497355692,
+    "max": 0.625728775532217,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.08806573744102358,
+    "mean": 0.09375752407257387,
+    "min": 0.08459959113449725,
+    "max": 0.1086072436422008,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.625728775532217
+    },
+    {
+     "seed": 1,
+     "ratio": 0.21280046497355692
+    },
+    {
+     "seed": 2,
+     "ratio": 0.34192260147217535
+    }
+   ]
+  },
+  {
+   "exp": "exp4",
+   "scheme": "Psi6",
+   "prior_calls": 12,
+   "net_calls": 6,
+   "rollout": {
+    "n": 3,
+    "median": 0.00017951454925463687,
+    "mean": 0.00018380680971186723,
+    "min": 0.0001665538639363241,
+    "max": 0.00020535201594464074,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.5390572994310018,
+    "mean": 0.5498829306697481,
+    "min": 0.37912001396082057,
+    "max": 0.731471478617422,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.09568320555072637,
+    "mean": 0.10082211553877637,
+    "min": 0.09230672332764768,
+    "max": 0.11447641773795506,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.731471478617422
+    },
+    {
+     "seed": 1,
+     "ratio": 0.5390572994310018
+    },
+    {
+     "seed": 2,
+     "ratio": 0.37912001396082057
+    }
+   ]
+  },
+  {
+   "exp": "exp4",
+   "scheme": "Psi4-field",
+   "prior_calls": 6,
+   "net_calls": 12,
+   "rollout": {
+    "n": 3,
+    "median": 0.00014416327419349768,
+    "mean": 0.0001605688921842544,
+    "min": 0.00014382198966059095,
+    "max": 0.0001937214126986746,
+    "q1": null,
+    "q3": null
+   },
+   "ratio_vs_budget_matched_additive": {
+    "n": 3,
+    "median": 0.270845474444843,
+    "mean": 0.3613934397021659,
+    "min": 0.23943164649722964,
+    "max": 0.573903198164425,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_budget_matched_additive": 3,
+   "total": 3,
+   "ratio_vs_shipped_b1": {
+    "n": 3,
+    "median": 0.09908683478730726,
+    "mean": 0.08857073795025451,
+    "min": 0.06701345947886181,
+    "max": 0.09961191958459446,
+    "q1": null,
+    "q3": null
+   },
+   "wins_vs_shipped_b1": 3,
+   "per_seed_ratios": [
+    {
+     "seed": 0,
+     "ratio": 0.573903198164425
+    },
+    {
+     "seed": 1,
+     "ratio": 0.23943164649722964
+    },
+    {
+     "seed": 2,
+     "ratio": 0.270845474444843
+    }
+   ]
+  }
+ ],
+ "exp3_monotone_negative_richardson": [
+  {
+   "seed": 0,
+   "ratios_psi2_psi4_psi6": [
+    1.5574485840866255,
+    2.2207312172733067,
+    3.1058823495487853
+   ],
+   "strictly_increasing": true
+  },
+  {
+   "seed": 1,
+   "ratios_psi2_psi4_psi6": [
+    0.9863103625639763,
+    1.058762148345964,
+    0.8704338555872232
+   ],
+   "strictly_increasing": false
+  },
+  {
+   "seed": 2,
+   "ratios_psi2_psi4_psi6": [
+    0.22563023316943576,
+    57.46459662647725,
+    51.312608280037644
+   ],
+   "strictly_increasing": false
+  }
+ ]
+}

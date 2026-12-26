@@ -1,0 +1,146 @@
+{
+ "cells": [
+  {
+   "exp": "exp1",
+   "budget": 1,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp1",
+   "budget": 2,
+   "ratio_psi2": 0.22176470588235295,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp1",
+   "budget": 6,
+   "ratio_psi2": NaN,
+   "ratio_psi4": 3.405263157894737,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": 4.40080971659919
+  },
+  {
+   "exp": "exp1",
+   "budget": 12,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": 0.2893226176808266,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp2",
+   "budget": 1,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp2",
+   "budget": 2,
+   "ratio_psi2": 1.0084406098158192,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp2",
+   "budget": 6,
+   "ratio_psi2": NaN,
+   "ratio_psi4": 0.8687880094047413,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": 0.9755354734666378
+  },
+  {
+   "exp": "exp2",
+   "budget": 12,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": 0.7758637598455977,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp3",
+   "budget": 1,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp3",
+   "budget": 2,
+   "ratio_psi2": 1.5575682382133995,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp3",
+   "budget": 6,
+   "ratio_psi2": NaN,
+   "ratio_psi4": 2.220857142857143,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": 0.6394285714285715
+  },
+  {
+   "exp": "exp3",
+   "budget": 12,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": 3.1054987212276215,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp4",
+   "budget": 1,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp4",
+   "budget": 2,
+   "ratio_psi2": 0.2771826714688426,
+   "ratio_psi4": NaN,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": NaN
+  },
+  {
+   "exp": "exp4",
+   "budget": 6,
+   "ratio_psi2": NaN,
+   "ratio_psi4": 0.625728775532217,
+   "ratio_psi6": NaN,
+   "ratio_psi4_field": 0.573903198164425
+  },
+  {
+   "exp": "exp4",
+   "budget": 12,
+   "ratio_psi2": NaN,
+   "ratio_psi4": NaN,
+   "ratio_psi6": 0.731471478617422,
+   "ratio_psi4_field": NaN
+  }
+ ],
+ "wins": {
+  "psi2": [
+   2,
+   4
+  ],
+  "psi4": [
+   2,
+   4
+  ],
+  "psi6": [
+   3,
+   4
+  ]
+ }
+}

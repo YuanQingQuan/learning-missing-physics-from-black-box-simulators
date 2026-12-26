@@ -1,0 +1,35 @@
+Contributed by:
+	Favoreel
+	KULeuven
+	Departement Electrotechniek ESAT/SISTA
+	Kardinaal Mercierlaan 94
+	B-3001 Leuven
+	Belgium
+	wouter.favoreel@esat.kuleuven.ac.be
+Description:
+	Heat flow density through a two layer wall (brick and insulation 
+	layer). The inputs are the internal and external temperature of 
+	the wall.  The output is the heat flow density through the wall. 
+Sampling:
+Number:
+	1680
+Inputs:
+	u1: internal wall temperature
+	u2: external wall temperature
+Outputs:
+	y: heat flow density through the wall
+References:
+	- System Identification Competition, Benchmark tests for estimation 
+	  methods of thermal characteristics of buildings and building 
+	  components. Organization: J. Bloem, Joint Research Centre, 
+	  Ispra, Italy, 1994.
+
+Properties:
+Columns:
+	Column 1: input u1
+	Column 2: input u2
+	Column 3: output y
+Category:
+	thermic systems
+Where:
+

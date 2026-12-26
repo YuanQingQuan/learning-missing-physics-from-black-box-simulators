@@ -1,0 +1,11 @@
+experiment,system,prior_median,prior_min,prior_max,bb_median,bb_min,bb_max,ours_median,ours_min,ours_max,gain_vs_bb,source
+exp1,damped pendulum,1.563,1.56,1.632,0.15,0.143,0.374,0.0183,0.013,0.047,8.2,results/matrix/exp1_s*.json
+exp2,Lorenz-Stenflo,0.417,0.365,0.555,0.0269,0.012,0.034,0.0029,0.002,0.005,6.6,results/matrix/exp2_s*.json
+exp3,Sel'kov,0.46,0.459,0.552,0.181,0.169,0.871,0.0515,0.046,0.059,3.9,results/matrix/exp3_s*.json
+exp4,double pendulum,0.399,0.374,0.453,0.296,0.283,0.506,0.0071,0.005,0.014,41.8,results/matrix/exp4_s*.json
+exp9,2D decaying NS,1.049,1.013,1.071,0.619,0.566,0.636,0.593,0.529,0.606,1.05,results/exp9.json + results/rebuttal_r6_pde_bb_baselines.json
+exp10,2D Kolmogorov,0.227,0.227,0.227,0.902,0.9,0.911,0.14,0.139,0.149,6.5,results/exp10.json + results/rebuttal_r6_pde_bb_baselines.json
+exp15,KdV soliton,0.875,0.868,0.935,1.013,0.974,1.056,0.073,0.044,0.085,13.9,results/exp15.json
+exp13,2-scale Lorenz-96,0.435,0.335,0.616,0.517,0.428,0.89,0.12,0.04,0.429,4.3,results/exp13.json
+exp17_pendulum,pendulum partial obs W=4,1.636,1.555,1.673,0.678,0.277,1.072,0.0404,0.021,0.055,16.8,results/exp17_summary_3seeds.json
+exp17_ls,Lorenz-Stenflo partial obs W=4,1.62,1.357,1.679,1.014,1.006,1.22,0.594,0.453,0.64,1.9,results/exp17_summary_3seeds.json

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large external datasets downloaded by the user (see README Section 3).
+# These are intentionally not committed; keep the repository lean.
+data/f16/
+data/neurobem/
+data/pendulum/ext/
+data/magnet/ext/
+data/plasticity/
+data/rock_friction/
+data/viv_alt/
+
+# Archives produced locally
+*.zip

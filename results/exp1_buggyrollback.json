@@ -1,0 +1,203 @@
+[
+  {
+    "seed": 0,
+    "dt": 0.05,
+    "H": 200,
+    "rel_l2_base": 1.563361617502757,
+    "rel_l2_blackbox": 1.6455831061092432,
+    "rel_l2_ours": 0.0535,
+    "rel_l2_reinjected": 0.012479103870886193,
+    "rel_l2_reinjected_full": 0.09260539260112709,
+    "rel_l2_reinjected_net": 0.03169506814444114,
+    "discovered_damping_coeff": -0.29578967259175104,
+    "true_damping": -0.3,
+    "discovered_damping_from_network": -0.31120715160245016,
+    "discovered_damping_from_defect": -0.2957894280084907,
+    "energy_end_ref": 0.4598471184228947,
+    "energy_end_base": 8.27978085991522,
+    "energy_end_ours": 0.39010417412815823,
+    "max_dEdt_reinjected": -4.84932496808478e-07,
+    "coef_omega": [
+      1.424683218486637e-06,
+      -2.2881980116581225e-05,
+      -0.29578967259175104,
+      0.07323720253808266,
+      -3.700273177033673e-07,
+      -1.7847595133084768e-05
+    ],
+    "v2_symbolic": {
+      "discovered_damping_coeff": -0.29578967259175104,
+      "discovered_damping_from_defect": -0.2957894280084907,
+      "rel_l2_reinjected": 0.012479103870886193,
+      "rel_l2_reinjected_full": 0.09260539260112709,
+      "max_dEdt_reinjected": -4.84932496808478e-07,
+      "coef_omega": [
+        1.424683218486637e-06,
+        -2.2881980116581225e-05,
+        -0.29578967259175104,
+        0.07323720253808266,
+        -3.700273177033673e-07,
+        -1.7847595133084768e-05
+      ]
+    },
+    "v1_full_reference": {
+      "rel_l2_ours": [
+        0.0535,
+        0.07521,
+        0.0876
+      ],
+      "rel_l2_reinjected": [
+        0.01663,
+        0.43004,
+        0.32359
+      ],
+      "rel_l2_base": [
+        1.56336,
+        1.63215,
+        1.56003
+      ],
+      "rel_l2_blackbox": [
+        0.11101,
+        0.15717,
+        0.36377
+      ]
+    },
+    "rel_l2_ours_v1_full": 0.0535,
+    "rel_l2_base_v1_full": 1.56336,
+    "rel_l2_blackbox_v1_full": 0.11101
+  },
+  {
+    "seed": 1,
+    "dt": 0.05,
+    "H": 200,
+    "rel_l2_base": 1.6321514685230636,
+    "rel_l2_blackbox": 1.1622515410861363,
+    "rel_l2_ours": 0.07521,
+    "rel_l2_reinjected": 0.011674087659105582,
+    "rel_l2_reinjected_full": 0.0932915160320469,
+    "rel_l2_reinjected_net": 0.020132328634050293,
+    "discovered_damping_coeff": -0.2956840062461294,
+    "true_damping": -0.3,
+    "discovered_damping_from_network": -0.3077146029451234,
+    "discovered_damping_from_defect": -0.2956837787384588,
+    "energy_end_ref": 0.5883834926281624,
+    "energy_end_base": 10.420464297436324,
+    "energy_end_ours": 0.5211928251018279,
+    "max_dEdt_reinjected": -1.7601774597237298e-08,
+    "coef_omega": [
+      1.4915549921011218e-05,
+      0.00204105704272228,
+      -0.2956840062461294,
+      0.0707439095512118,
+      -0.00015785053627602154,
+      -1.0050452983296318e-05
+    ],
+    "v2_symbolic": {
+      "discovered_damping_coeff": -0.2956840062461294,
+      "discovered_damping_from_defect": -0.2956837787384588,
+      "rel_l2_reinjected": 0.011674087659105582,
+      "rel_l2_reinjected_full": 0.0932915160320469,
+      "max_dEdt_reinjected": -1.7601774597237298e-08,
+      "coef_omega": [
+        1.4915549921011218e-05,
+        0.00204105704272228,
+        -0.2956840062461294,
+        0.0707439095512118,
+        -0.00015785053627602154,
+        -1.0050452983296318e-05
+      ]
+    },
+    "v1_full_reference": {
+      "rel_l2_ours": [
+        0.0535,
+        0.07521,
+        0.0876
+      ],
+      "rel_l2_reinjected": [
+        0.01663,
+        0.43004,
+        0.32359
+      ],
+      "rel_l2_base": [
+        1.56336,
+        1.63215,
+        1.56003
+      ],
+      "rel_l2_blackbox": [
+        0.11101,
+        0.15717,
+        0.36377
+      ]
+    },
+    "rel_l2_ours_v1_full": 0.07521,
+    "rel_l2_base_v1_full": 1.63215,
+    "rel_l2_blackbox_v1_full": 0.15717
+  },
+  {
+    "seed": 2,
+    "dt": 0.05,
+    "H": 200,
+    "rel_l2_base": 1.5600289183316451,
+    "rel_l2_blackbox": 1.1406424757109979,
+    "rel_l2_ours": 0.0876,
+    "rel_l2_reinjected": 0.014646692640993277,
+    "rel_l2_reinjected_full": 0.09482466896436005,
+    "rel_l2_reinjected_net": 0.09749260339143281,
+    "discovered_damping_coeff": -0.2956758753323455,
+    "true_damping": -0.3,
+    "discovered_damping_from_network": -0.27310442545390273,
+    "discovered_damping_from_defect": -0.2956759088556679,
+    "energy_end_ref": 0.4757517045190292,
+    "energy_end_base": 8.262708705598492,
+    "energy_end_ours": 0.5725111070209479,
+    "max_dEdt_reinjected": -5.176993939276536e-07,
+    "coef_omega": [
+      -1.289117265547593e-05,
+      0.0016940205181651578,
+      -0.2956758753323455,
+      0.07112698024358875,
+      0.0002182796789388365,
+      -1.2789495512702135e-06
+    ],
+    "v2_symbolic": {
+      "discovered_damping_coeff": -0.2956758753323455,
+      "discovered_damping_from_defect": -0.2956759088556679,
+      "rel_l2_reinjected": 0.014646692640993277,
+      "rel_l2_reinjected_full": 0.09482466896436005,
+      "max_dEdt_reinjected": -5.176993939276536e-07,
+      "coef_omega": [
+        -1.289117265547593e-05,
+        0.0016940205181651578,
+        -0.2956758753323455,
+        0.07112698024358875,
+        0.0002182796789388365,
+        -1.2789495512702135e-06
+      ]
+    },
+    "v1_full_reference": {
+      "rel_l2_ours": [
+        0.0535,
+        0.07521,
+        0.0876
+      ],
+      "rel_l2_reinjected": [
+        0.01663,
+        0.43004,
+        0.32359
+      ],
+      "rel_l2_base": [
+        1.56336,
+        1.63215,
+        1.56003
+      ],
+      "rel_l2_blackbox": [
+        0.11101,
+        0.15717,
+        0.36377
+      ]
+    },
+    "rel_l2_ours_v1_full": 0.0876,
+    "rel_l2_base_v1_full": 1.56003,
+    "rel_l2_blackbox_v1_full": 0.36377
+  }
+]

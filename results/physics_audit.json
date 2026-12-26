@@ -1,0 +1,21 @@
+{
+  "exp1_twin_maxerr": 1.7763568394002505e-15,
+  "exp1_base_dEdt_max": 0.0,
+  "exp2_twin_maxerr": 0.0,
+  "exp2_div_mean": -3.7,
+  "exp2_div_theory": -3.7,
+  "exp2_div_maxerr": 0.0,
+  "exp3_twin_maxerr": 0.0,
+  "exp3_fixed_point_residual": 5.551115123125783e-17,
+  "exp3_orthant_inward_ok": true,
+  "exp4_twin_maxerr": 0.0,
+  "exp4_damp0_dEdt_max": 3.552713678800501e-14,
+  "exp4_damping_power_max": -0.00016516686343280573,
+  "exp5_twin_maxerr": 6.938893903907228e-18,
+  "exp5_gates_in_01_ok": true,
+  "exp6_twin_maxerr": 0.0,
+  "exp6_orthant_inward_ok": true,
+  "exp8_twin_maxerr": 0.0,
+  "exp8_fixed_point_residual": 2.2204460492503132e-17,
+  "ALL_PASS": true
+}

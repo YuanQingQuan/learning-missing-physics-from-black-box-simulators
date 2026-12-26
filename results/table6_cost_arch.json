@@ -1,0 +1,92 @@
+{
+  "title": "Table 6 - corrector architectures, parameter counts and wall-clock costs",
+  "source": "manuscript Table 6 (tab:cost_arch)",
+  "measurement": "4-thread CPU and RTX 4060 Laptop GPU, PyTorch 2.13; timings measured in the original study",
+  "note": "Values are the archived measurements reported in the manuscript. Raw per-run timing logs were not retained; the GPU training figures listed under 'evidence' are stored in results/rebuttal_r4_battery_and_costs.json. Parameter counts are deterministic for the listed architectures.",
+  "rows": [
+    {
+      "benchmark": "Damped pendulum",
+      "corrector": "MLP 2->64^2->2",
+      "schedule": "h=0.05, 120 ep/st (90.8 s GPU); 32x200",
+      "params": 4483,
+      "inference_ms_cpu": 29.6,
+      "reference": "4.97x vs ANI-4",
+      "evidence": {
+        "train_s_gpu": 90.8,
+        "source": "results/rebuttal_r4_battery_and_costs.json"
+      }
+    },
+    {
+      "benchmark": "Lorenz-Stenflo",
+      "corrector": "MLP 4->96^2->4",
+      "schedule": "h=0.01, 160 ep/st; 32x200",
+      "params": 10181,
+      "inference_ms_cpu": 41.3,
+      "reference": "5.18x vs ANI-4"
+    },
+    {
+      "benchmark": "1D KdV soliton",
+      "corrector": "1D CNN w32 d3 k5",
+      "schedule": "N=128, dt=0.005, 30 ep/st; 8x100",
+      "params": 10530,
+      "inference_ms_cpu": 51.8,
+      "reference": "1.095x GPU tr vs GT",
+      "evidence": {
+        "gpu_train_gt_ms": 49.45,
+        "gpu_train_bb_ms": 45.14,
+        "source": "results/rebuttal_r4_battery_and_costs.json"
+      }
+    },
+    {
+      "benchmark": "2D Kolmogorov",
+      "corrector": "Spectral + Backsc.",
+      "schedule": "128^2 LES, dt=0.01, 30 ep/st; 200 st",
+      "params": 30133,
+      "inference_ms_cpu": 6340.0,
+      "inference_ms_gpu": 2590.0,
+      "reference": "15.1x CPU / 13.0x GPU vs 1024^2 DNS",
+      "evidence": {
+        "gpu_200step_ms": 2594.1,
+        "gpu_dns_ms": 33818.9,
+        "gpu_speedup": 13.0,
+        "source": "results/rebuttal_r4_battery_and_costs.json"
+      }
+    },
+    {
+      "benchmark": "F-16 GVT",
+      "corrector": "Tanh 96->64^2->1",
+      "schedule": "Lag-48 ARX, 2225 win., 6 ep; 64x50",
+      "params": 10433,
+      "inference_ms_cpu": 3.7,
+      "reference": ">2100x RT aggregate (B=64)"
+    },
+    {
+      "benchmark": "NASA Battery",
+      "corrector": "Deg-5 + MLP 6->128^3->1",
+      "schedule": "Cyc 0-133 tr, 6000 ep (29.1 s GPU); 1 cyc",
+      "params": 34050,
+      "inference_ms_cpu": 0.29,
+      "reference": "1x prior call",
+      "evidence": {
+        "train_s_gpu": 29.1,
+        "source": "results/rebuttal_r8_battery_unified.json"
+      }
+    },
+    {
+      "benchmark": "CAMELS Hydro",
+      "corrector": "MLP 9->64^2->3",
+      "schedule": "Daily, H in {30,...,730}; 1270 d",
+      "params": 4996,
+      "inference_ms_cpu": 30.2,
+      "reference": "1x prior call"
+    },
+    {
+      "benchmark": "Doherty RF PA",
+      "corrector": "Tanh 99->128^3->2",
+      "schedule": "32-tap IQ, 23040 tr, 12 ep; 7680 smp",
+      "params": 46082,
+      "inference_ms_cpu": 5.12,
+      "reference": "0.67 us/sample"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[
+ {
+  "system": "kdv",
+  "seed": 0,
+  "grad_through": false,
+  "H": 200,
+  "rel_l2_base": 0.9350013144900636,
+  "rel_l2": 0.07362213357414218,
+  "train_secs": 191.3,
+  "protocol": "matched init/batches; detach_every=10 in both arms",
+  "gpu": false
+ }
+]

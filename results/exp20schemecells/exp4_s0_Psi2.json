@@ -1,0 +1,17 @@
+[
+ {
+  "exp": "exp4",
+  "seed": 0,
+  "scheme": "Psi2",
+  "order": 2,
+  "nsub": 1,
+  "h": 0.02,
+  "stride_fine": 12,
+  "prior_calls": 2,
+  "net_calls": 1,
+  "one_step": 2.5830139148872344e-05,
+  "rollout": 0.00024866324661385145,
+  "seconds": 195.98065757751465,
+  "gpu": false
+ }
+]

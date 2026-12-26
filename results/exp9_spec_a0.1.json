@@ -1,0 +1,36 @@
+[
+  {
+    "seed": 0,
+    "n": 64,
+    "nu": 0.01,
+    "dt": 0.05,
+    "T": 200,
+    "closure": "spec",
+    "aux_weight": 0.1,
+    "rel_l2_base": 1.0704529910653637,
+    "rel_l2_ours": 0.8479583124679513,
+    "spectrum_relerr_base": 0.3268709744027908,
+    "spectrum_relerr_ours": 0.12490841856121104,
+    "enstrophy_ref": 0.1264546418473804,
+    "enstrophy_base": 0.24052909211341733,
+    "enstrophy_ours": 0.11437745360474055,
+    "backscatter_band_gains": null
+  },
+  {
+    "seed": 1,
+    "n": 64,
+    "nu": 0.01,
+    "dt": 0.05,
+    "T": 200,
+    "closure": "spec",
+    "aux_weight": 0.1,
+    "rel_l2_base": 1.0124548681138203,
+    "rel_l2_ours": 0.7751514249648932,
+    "spectrum_relerr_base": 0.32109974995863205,
+    "spectrum_relerr_ours": 0.1338610929044502,
+    "enstrophy_ref": 0.11574494175749978,
+    "enstrophy_base": 0.17707463716886368,
+    "enstrophy_ours": 0.08777198382393271,
+    "backscatter_band_gains": null
+  }
+]

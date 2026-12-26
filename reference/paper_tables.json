@@ -1,0 +1,15 @@
+{
+  "note": "Paper Table 2 values (3-seed medians and min-max ranges). Transcription from manuscript/main.tex. Used by scripts/check_tables.py.",
+  "table2": {
+    "exp1":  {"system": "damped pendulum", "base": [1.563, 1.560, 1.632], "bb": [0.150, 0.143, 0.374], "ours": [0.0183, 0.013, 0.047], "gain_vs_bb": 8.2},
+    "exp2":  {"system": "Lorenz-Stenflo", "base": [0.417, 0.365, 0.555], "bb": [0.0269, 0.012, 0.034], "ours": [0.0029, 0.002, 0.005], "gain_vs_bb": 6.6},
+    "exp3":  {"system": "Sel'kov", "base": [0.460, 0.459, 0.552], "bb": [0.181, 0.169, 0.871], "ours": [0.0515, 0.046, 0.059], "gain_vs_bb": 3.9},
+    "exp4":  {"system": "double pendulum", "base": [0.399, 0.374, 0.453], "bb": [0.296, 0.283, 0.506], "ours": [0.0071, 0.005, 0.014], "gain_vs_bb": 41.8},
+    "exp9":  {"system": "2D decaying NS", "base": [1.049, 1.013, 1.071], "bb": [0.619, 0.566, 0.636], "ours": [0.593, 0.529, 0.606], "gain_vs_bb": 1.05},
+    "exp10": {"system": "2D Kolmogorov", "base": [0.227, 0.227, 0.227], "bb": [0.902, 0.900, 0.911], "ours": [0.140, 0.139, 0.149], "gain_vs_bb": 6.5},
+    "exp15": {"system": "KdV soliton", "base": [0.875, 0.868, 0.935], "bb": [1.013, 0.974, 1.056], "ours": [0.073, 0.044, 0.085], "gain_vs_bb": 13.9},
+    "exp13": {"system": "2-scale Lorenz-96", "base": [0.435, 0.335, 0.616], "bb": [0.517, 0.428, 0.890], "ours": [0.120, 0.040, 0.429], "gain_vs_bb": 4.3},
+    "exp17_pendulum": {"system": "pendulum partial obs W=4", "base": [1.636, 1.555, 1.673], "bb": [0.678, 0.277, 1.072], "ours": [0.0404, 0.021, 0.055], "gain_vs_bb": 16.8},
+    "exp17_ls": {"system": "Lorenz-Stenflo partial obs W=4", "base": [1.620, 1.357, 1.679], "bb": [1.014, 1.006, 1.220], "ours": [0.594, 0.453, 0.640], "gain_vs_bb": 1.9}
+  }
+}

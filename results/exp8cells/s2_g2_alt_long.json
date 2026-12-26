@@ -1,0 +1,13 @@
+[
+ {
+  "eps": 5.0,
+  "a": 0.75,
+  "b": 0.75,
+  "arm": "alt_long",
+  "seed": 2,
+  "rel_l2": 0.09893571463842402,
+  "prior_calls": 2,
+  "residual_calls": 1,
+  "secs": 1294.6
+ }
+]

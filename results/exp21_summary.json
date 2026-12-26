@@ -1,0 +1,111 @@
+{
+ "n_records": 12,
+ "systems": [
+  {
+   "system": "kdv",
+   "blackbox_oracle": {
+    "n": 3,
+    "median": 0.07362213357414218,
+    "mean": 0.07325165527983739,
+    "min": 0.056073346235464734,
+    "max": 0.09005948602990525,
+    "q1": null,
+    "q3": null
+   },
+   "intrusive_grad": {
+    "n": 3,
+    "median": 0.08024334594215347,
+    "mean": 0.07977703922038665,
+    "min": 0.06818819220534003,
+    "max": 0.09089957951366642,
+    "q1": null,
+    "q3": null
+   },
+   "paired": [
+    {
+     "seed": 0,
+     "blackbox": 0.07362213357414218,
+     "intrusive": 0.09089957951366642,
+     "ratio_blackbox_over_intrusive": 0.8099282083375684,
+     "blackbox_within_1p25x": true
+    },
+    {
+     "seed": 1,
+     "blackbox": 0.09005948602990525,
+     "intrusive": 0.08024334594215347,
+     "ratio_blackbox_over_intrusive": 1.1223296458104841,
+     "blackbox_within_1p25x": true
+    },
+    {
+     "seed": 2,
+     "blackbox": 0.056073346235464734,
+     "intrusive": 0.06818819220534003,
+     "ratio_blackbox_over_intrusive": 0.822332201836456,
+     "blackbox_within_1p25x": true
+    }
+   ],
+   "ratio_blackbox_over_intrusive": {
+    "n": 3,
+    "median": 0.822332201836456,
+    "mean": 0.9181966853281694,
+    "min": 0.8099282083375684,
+    "max": 1.1223296458104841,
+    "q1": null,
+    "q3": null
+   }
+  },
+  {
+   "system": "pendulum",
+   "blackbox_oracle": {
+    "n": 3,
+    "median": 0.02008360365841137,
+    "mean": 0.02155610684236232,
+    "min": 0.016716285133863147,
+    "max": 0.027868431734812443,
+    "q1": null,
+    "q3": null
+   },
+   "intrusive_grad": {
+    "n": 3,
+    "median": 0.006530014864064143,
+    "mean": 0.0064409576033226355,
+    "min": 0.002889858440152819,
+    "max": 0.009902999505750944,
+    "q1": null,
+    "q3": null
+   },
+   "paired": [
+    {
+     "seed": 0,
+     "blackbox": 0.02008360365841137,
+     "intrusive": 0.006530014864064143,
+     "ratio_blackbox_over_intrusive": 3.075583145902942,
+     "blackbox_within_1p25x": false
+    },
+    {
+     "seed": 1,
+     "blackbox": 0.016716285133863147,
+     "intrusive": 0.002889858440152819,
+     "ratio_blackbox_over_intrusive": 5.784465045623193,
+     "blackbox_within_1p25x": false
+    },
+    {
+     "seed": 2,
+     "blackbox": 0.027868431734812443,
+     "intrusive": 0.009902999505750944,
+     "ratio_blackbox_over_intrusive": 2.814140475179109,
+     "blackbox_within_1p25x": false
+    }
+   ],
+   "ratio_blackbox_over_intrusive": {
+    "n": 3,
+    "median": 3.075583145902942,
+    "mean": 3.8913962222350813,
+    "min": 2.814140475179109,
+    "max": 5.784465045623193,
+    "q1": null,
+    "q3": null
+   }
+  }
+ ]
+}

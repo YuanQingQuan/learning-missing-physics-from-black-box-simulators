@@ -1,0 +1,15 @@
+[
+ {
+  "system": "pend",
+  "W": 1,
+  "full_obs": true,
+  "use_alg": true,
+  "seed": 1,
+  "rel_obs": 0.0006341924252595045,
+  "rel_obs_late": 0.0006602369024867393,
+  "rel_hidden": null,
+  "rel_base": 1.6321514685230605,
+  "rel_bb": 0.17824887772029158,
+  "secs": 164.9
+ }
+]

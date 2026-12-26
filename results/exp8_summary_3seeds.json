@@ -1,0 +1,1086 @@
+{
+ "n_records": 168,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "grids": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "n_complete_cells": 42,
+ "arm_stats": {
+  "add_short": {
+   "n": 42,
+   "median": 0.26171474115047455,
+   "mean": 0.32089259432531003,
+   "min": 0.16875165482972393,
+   "max": 0.8359547727722534,
+   "q1": 0.20700621983508596,
+   "q3": 0.35175447120323555
+  },
+  "add_long": {
+   "n": 42,
+   "median": 0.09139783201291463,
+   "mean": 0.10734093498954086,
+   "min": 0.04755798845451951,
+   "max": 0.251748294994907,
+   "q1": 0.06946325477066229,
+   "q3": 0.14023808307141222
+  },
+  "alt_short": {
+   "n": 42,
+   "median": 0.3911700074383374,
+   "mean": 0.35892226505360836,
+   "min": 0.19452502214472236,
+   "max": 0.5481115560005345,
+   "q1": 0.24273662228382611,
+   "q3": 0.44190614937564293
+  },
+  "alt_long": {
+   "n": 42,
+   "median": 0.07919025869069586,
+   "mean": 0.10957093937098344,
+   "min": 0.050939717352910655,
+   "max": 0.2804378427706078,
+   "q1": 0.06032481696229787,
+   "q3": 0.15464629948419362
+  }
+ },
+ "curriculum": {
+  "wins": 84,
+  "total": 84,
+  "by_coupling": {
+   "add": {
+    "wins": 42,
+    "total": 42,
+    "ratio": {
+     "n": 42,
+     "median": 0.32123671286701105,
+     "mean": 0.3747912709206942,
+     "min": 0.1372257548288534,
+     "max": 0.9027988496346437,
+     "q1": 0.27763402108845553,
+     "q3": 0.438155495866722
+    }
+   },
+   "alt": {
+    "wins": 42,
+    "total": 42,
+    "ratio": {
+     "n": 42,
+     "median": 0.26190062548702847,
+     "mean": 0.3171677976577994,
+     "min": 0.12758913828790644,
+     "max": 0.6866916228146296,
+     "q1": 0.1670920211227366,
+     "q3": 0.44324634343368174
+    }
+   }
+  },
+  "per_seed": {
+   "0": {
+    "cells": 14,
+    "curriculum_wins": 28,
+    "curriculum_total": 28
+   },
+   "1": {
+    "cells": 14,
+    "curriculum_wins": 28,
+    "curriculum_total": 28
+   },
+   "2": {
+    "cells": 14,
+    "curriculum_wins": 28,
+    "curriculum_total": 28
+   }
+  }
+ },
+ "coupling": [
+  {
+   "horizon": "short",
+   "alternating_wins": 6,
+   "total": 42,
+   "ratio_alt_over_add": {
+    "n": 42,
+    "median": 1.2442346308472128,
+    "mean": 1.285717925373353,
+    "min": 0.3887949394830018,
+    "max": 1.9426092790057736,
+    "q1": 1.057294752322907,
+    "q3": 1.603265173650906
+   },
+   "rel_improvement_of_alt": {
+    "n": 42,
+    "median": -0.2442346308472127,
+    "mean": -0.28571792537335305,
+    "min": -0.9426092790057736,
+    "max": 0.6112050605169982,
+    "q1": -0.6032651736509059,
+    "q3": -0.05729475232290713
+   }
+  },
+  {
+   "horizon": "long",
+   "alternating_wins": 24,
+   "total": 42,
+   "ratio_alt_over_add": {
+    "n": 42,
+    "median": 0.9751527322608089,
+    "mean": 1.0561030140210623,
+    "min": 0.35000804203922603,
+    "max": 2.5536400977522495,
+    "q1": 0.8404587467006298,
+    "q3": 1.1874194308813304
+   },
+   "rel_improvement_of_alt": {
+    "n": 42,
+    "median": 0.024847267739191145,
+    "mean": -0.05610301402106233,
+    "min": -1.5536400977522498,
+    "max": 0.6499919579607739,
+    "q1": -0.18741943088133037,
+    "q3": 0.15954125329937016
+   }
+  }
+ ],
+ "paired_coupling_rows": [
+  {
+   "seed": 0,
+   "grid": 0,
+   "horizon": "short",
+   "additive": 0.16875165482972393,
+   "alternating": 0.19452502214472236,
+   "ratio": 1.1527295678433769,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 0,
+   "horizon": "long",
+   "additive": 0.09009588807906664,
+   "alternating": 0.050939717352910655,
+   "ratio": 0.5653944751419379,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 1,
+   "horizon": "short",
+   "additive": 0.19151038121281008,
+   "alternating": 0.20226046137985879,
+   "ratio": 1.0561331458846765,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 1,
+   "horizon": "long",
+   "additive": 0.08616761453435254,
+   "alternating": 0.057735045737170955,
+   "ratio": 0.6700318449010059,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 2,
+   "horizon": "short",
+   "additive": 0.19653885634600224,
+   "alternating": 0.21142301350060183,
+   "ratio": 1.0757313715532992,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 2,
+   "horizon": "long",
+   "additive": 0.06355029588626236,
+   "alternating": 0.05336800615353868,
+   "ratio": 0.8397758878896929,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 3,
+   "horizon": "short",
+   "additive": 0.22480308129821153,
+   "alternating": 0.21811061699554493,
+   "ratio": 0.9702296593800299,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 3,
+   "horizon": "long",
+   "additive": 0.05174304657163426,
+   "alternating": 0.051708878012142453,
+   "ratio": 0.9993396492523009,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 4,
+   "horizon": "short",
+   "additive": 0.16885085457807772,
+   "alternating": 0.2650348695308001,
+   "ratio": 1.5696388993296226,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 4,
+   "horizon": "long",
+   "additive": 0.0707866478840891,
+   "alternating": 0.059652453538088394,
+   "ratio": 0.8427077043649164,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 5,
+   "horizon": "short",
+   "additive": 0.17856044014115582,
+   "alternating": 0.27269224008879983,
+   "ratio": 1.5271705192551654,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 5,
+   "horizon": "long",
+   "additive": 0.0808982095783577,
+   "alternating": 0.07142739086228916,
+   "ratio": 0.8829291925565407,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 6,
+   "horizon": "short",
+   "additive": 0.18547226970542172,
+   "alternating": 0.2757843012578446,
+   "ratio": 1.486930103868691,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 6,
+   "horizon": "long",
+   "additive": 0.1649897412748194,
+   "alternating": 0.1484048429477712,
+   "ratio": 0.899479214896015,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 7,
+   "horizon": "short",
+   "additive": 0.19554596308113895,
+   "alternating": 0.22657283993405083,
+   "ratio": 1.1586679487729323,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 7,
+   "horizon": "long",
+   "additive": 0.1622530356468327,
+   "alternating": 0.05678986732166865,
+   "ratio": 0.35000804203922603,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 8,
+   "horizon": "short",
+   "additive": 0.2138930924828573,
+   "alternating": 0.2481245497337512,
+   "ratio": 1.1600400314640242,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 8,
+   "horizon": "long",
+   "additive": 0.0727035007803544,
+   "alternating": 0.060548938103701024,
+   "ratio": 0.8328201180659278,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 9,
+   "horizon": "short",
+   "additive": 0.16896476901335256,
+   "alternating": 0.22311780682033328,
+   "ratio": 1.32049898995631,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 9,
+   "horizon": "long",
+   "additive": 0.05758618570650765,
+   "alternating": 0.08293012084551621,
+   "ratio": 1.4401044248385515,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 10,
+   "horizon": "short",
+   "additive": 0.1813762348886162,
+   "alternating": 0.21560816668970864,
+   "ratio": 1.1887343831021433,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 10,
+   "horizon": "long",
+   "additive": 0.16374625620850564,
+   "alternating": 0.060872359594732826,
+   "ratio": 0.3717480997991261,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 11,
+   "horizon": "short",
+   "additive": 0.20621711017049382,
+   "alternating": 0.2124546795018819,
+   "ratio": 1.0302475838509766,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 11,
+   "horizon": "long",
+   "additive": 0.05823005286378682,
+   "alternating": 0.05754087569856422,
+   "ratio": 0.9881645794340126,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 12,
+   "horizon": "short",
+   "additive": 0.2107404965566035,
+   "alternating": 0.22122901870939737,
+   "ratio": 1.0497698464422889,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 12,
+   "horizon": "long",
+   "additive": 0.04755798845451951,
+   "alternating": 0.09367025582117937,
+   "ratio": 1.969600878110263,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 13,
+   "horizon": "short",
+   "additive": 0.21349522491850642,
+   "alternating": 0.2140025422694769,
+   "ratio": 1.0023762468278348,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 0,
+   "grid": 13,
+   "horizon": "long",
+   "additive": 0.05015888915273848,
+   "alternating": 0.12808775059914335,
+   "ratio": 2.5536400977522495,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 0,
+   "horizon": "short",
+   "additive": 0.6084976098153029,
+   "alternating": 0.2834490718631511,
+   "ratio": 0.46581788866711626,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 0,
+   "horizon": "long",
+   "additive": 0.16997741073531394,
+   "alternating": 0.17977825949047235,
+   "ratio": 1.057659713209893,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 1,
+   "horizon": "short",
+   "additive": 0.7685406555879181,
+   "alternating": 0.29880471767953115,
+   "ratio": 0.3887949394830018,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 1,
+   "horizon": "long",
+   "additive": 0.1549131284359841,
+   "alternating": 0.20518669648802448,
+   "ratio": 1.32452748556308,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 2,
+   "horizon": "short",
+   "additive": 0.8228444835811451,
+   "alternating": 0.3417714348612665,
+   "ratio": 0.4153536198891738,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 2,
+   "horizon": "long",
+   "additive": 0.13662439219925482,
+   "alternating": 0.13229617660657755,
+   "ratio": 0.9683203304841427,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 3,
+   "horizon": "short",
+   "additive": 0.33524471293949504,
+   "alternating": 0.39546624784826945,
+   "ratio": 1.1796345552499234,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 3,
+   "horizon": "long",
+   "additive": 0.12994992073181152,
+   "alternating": 0.21247774899664065,
+   "ratio": 1.6350740946979774,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 4,
+   "horizon": "short",
+   "additive": 0.3523968165143262,
+   "alternating": 0.45120649676427704,
+   "ratio": 1.2803932261003665,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 4,
+   "horizon": "long",
+   "additive": 0.12807718633944118,
+   "alternating": 0.14369720779303358,
+   "ratio": 1.1219578747786891,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 5,
+   "horizon": "short",
+   "additive": 0.3644172084520611,
+   "alternating": 0.42337800853094526,
+   "ratio": 1.161794774536945,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 5,
+   "horizon": "long",
+   "additive": 0.1832712664429582,
+   "alternating": 0.21572489088210492,
+   "ratio": 1.177079719418252,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 6,
+   "horizon": "short",
+   "additive": 0.38226273319464477,
+   "alternating": 0.4720094837208037,
+   "ratio": 1.2347776613642865,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 6,
+   "horizon": "long",
+   "additive": 0.1670912879611704,
+   "alternating": 0.17337066909346083,
+   "ratio": 1.037580541803889,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 7,
+   "horizon": "short",
+   "additive": 0.40952869367167105,
+   "alternating": 0.5015615938759677,
+   "ratio": 1.2247288202913607,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 7,
+   "horizon": "long",
+   "additive": 0.21320436801390777,
+   "alternating": 0.2166597298686052,
+   "ratio": 1.0162068061123026,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 8,
+   "horizon": "short",
+   "additive": 0.3397554251514987,
+   "alternating": 0.35935318211567774,
+   "ratio": 1.057681954468984,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 8,
+   "horizon": "long",
+   "additive": 0.1302917802361885,
+   "alternating": 0.1896063673049438,
+   "ratio": 1.455244275281463,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 9,
+   "horizon": "short",
+   "additive": 0.35154035609953865,
+   "alternating": 0.4407231916190575,
+   "ratio": 1.2536916003301388,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 9,
+   "horizon": "long",
+   "additive": 0.13347995481446992,
+   "alternating": 0.14133318733156794,
+   "ratio": 1.0588345458163633,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 10,
+   "horizon": "short",
+   "additive": 0.36735093817006764,
+   "alternating": 0.48068273207294215,
+   "ratio": 1.3085109690135235,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 10,
+   "horizon": "long",
+   "additive": 0.1510791556878844,
+   "alternating": 0.2804378427706078,
+   "ratio": 1.8562312020724188,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 11,
+   "horizon": "short",
+   "additive": 0.8359547727722534,
+   "alternating": 0.343943649728054,
+   "ratio": 0.41143810757541743,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 11,
+   "horizon": "long",
+   "additive": 0.1199173467331057,
+   "alternating": 0.18985968234519146,
+   "ratio": 1.5832545292029607,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 12,
+   "horizon": "short",
+   "additive": 0.8275963136297125,
+   "alternating": 0.38687376702840537,
+   "ratio": 0.46746675964714657,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 12,
+   "horizon": "long",
+   "additive": 0.11356752883141381,
+   "alternating": 0.18456755786375614,
+   "ratio": 1.6251789553133524,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 13,
+   "horizon": "short",
+   "additive": 0.3494225648972276,
+   "alternating": 0.429887935632475,
+   "ratio": 1.230280980161982,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 1,
+   "grid": 13,
+   "horizon": "long",
+   "additive": 0.251748294994907,
+   "alternating": 0.11083643622793159,
+   "ratio": 0.4402668793851171,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 0,
+   "horizon": "short",
+   "additive": 0.20726925638995003,
+   "alternating": 0.38184820050240414,
+   "ratio": 1.8422809400348628,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 0,
+   "horizon": "long",
+   "additive": 0.06453268264833505,
+   "alternating": 0.05750760456879747,
+   "ratio": 0.8911392213799619,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 1,
+   "horizon": "short",
+   "additive": 0.2135218648581219,
+   "alternating": 0.3964795435232534,
+   "ratio": 1.856856878740267,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 1,
+   "horizon": "long",
+   "additive": 0.0649800778959543,
+   "alternating": 0.06352922771033845,
+   "ratio": 0.9776723846355042,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 2,
+   "horizon": "short",
+   "additive": 0.23050550445608753,
+   "alternating": 0.43110851077503953,
+   "ratio": 1.8702742556725707,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 2,
+   "horizon": "long",
+   "additive": 0.10171946305795859,
+   "alternating": 0.09893571463842402,
+   "ratio": 0.9726330798861136,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 3,
+   "horizon": "short",
+   "additive": 0.2530129695572595,
+   "alternating": 0.43454649901032577,
+   "ratio": 1.7174870512398113,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 3,
+   "horizon": "long",
+   "additive": 0.07691544452305625,
+   "alternating": 0.09371674387182044,
+   "ratio": 1.2184385652705656,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 4,
+   "horizon": "short",
+   "additive": 0.2808387532197789,
+   "alternating": 0.4454550226453992,
+   "ratio": 1.5861593798516647,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 4,
+   "horizon": "long",
+   "additive": 0.06666101730377666,
+   "alternating": 0.07545039653587551,
+   "ratio": 1.131851861666697,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 5,
+   "horizon": "short",
+   "additive": 0.289930727424727,
+   "alternating": 0.5481115560005345,
+   "ratio": 1.890491431760497,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 5,
+   "horizon": "long",
+   "additive": 0.1108073236328453,
+   "alternating": 0.07477132231714981,
+   "ratio": 0.6747868269510864,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 6,
+   "horizon": "short",
+   "additive": 0.29533528459672304,
+   "alternating": 0.4709815166044276,
+   "ratio": 1.5947350051570963,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 6,
+   "horizon": "long",
+   "additive": 0.09424922418730705,
+   "alternating": 0.08850102752294049,
+   "ratio": 0.9390106739452536,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 7,
+   "horizon": "short",
+   "additive": 0.31807924142399036,
+   "alternating": 0.43283114173222903,
+   "ratio": 1.3607651344819378,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 7,
+   "horizon": "long",
+   "additive": 0.09269977594676261,
+   "alternating": 0.06521523410019665,
+   "ratio": 0.7035101588341454,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 8,
+   "horizon": "short",
+   "additive": 0.2573601747468245,
+   "alternating": 0.46806370422261856,
+   "ratio": 1.8187107025516733,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 8,
+   "horizon": "long",
+   "additive": 0.0729189808937443,
+   "alternating": 0.06350994479931205,
+   "ratio": 0.8709658859859429,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 9,
+   "horizon": "short",
+   "additive": 0.2692613621507965,
+   "alternating": 0.4385878989102332,
+   "ratio": 1.628855679132335,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 9,
+   "horizon": "long",
+   "additive": 0.07337846571928767,
+   "alternating": 0.06354675805275296,
+   "ratio": 0.866013719826927,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 10,
+   "horizon": "short",
+   "additive": 0.2806434929470146,
+   "alternating": 0.4359319150052272,
+   "ratio": 1.553329850721075,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 10,
+   "horizon": "long",
+   "additive": 0.05613266941547193,
+   "alternating": 0.06336139613389498,
+   "ratio": 1.1287793150352223,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 11,
+   "horizon": "short",
+   "additive": 0.2451887687575222,
+   "alternating": 0.4763059772963636,
+   "ratio": 1.9426092790057736,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 11,
+   "horizon": "long",
+   "additive": 0.07766869974889364,
+   "alternating": 0.06902650337934123,
+   "ratio": 0.8887299980881228,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 12,
+   "horizon": "short",
+   "additive": 0.25039853988026534,
+   "alternating": 0.4638259604024147,
+   "ratio": 1.8523508987880093,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 12,
+   "horizon": "long",
+   "additive": 0.07039733392629083,
+   "alternating": 0.05918207885600213,
+   "ratio": 0.8406863663042755,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 13,
+   "horizon": "short",
+   "additive": 0.26606930755412467,
+   "alternating": 0.4406060437234848,
+   "ratio": 1.6559822242325162,
+   "alternating_win": false,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  },
+  {
+   "seed": 2,
+   "grid": 13,
+   "horizon": "long",
+   "additive": 0.0815977358813939,
+   "alternating": 0.05621654544312305,
+   "ratio": 0.6889473688931321,
+   "alternating_win": true,
+   "additive_cost": 1,
+   "alternating_cost": 2
+  }
+ ]
+}

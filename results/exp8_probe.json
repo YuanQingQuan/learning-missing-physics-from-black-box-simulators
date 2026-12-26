@@ -1,0 +1,359 @@
+{
+ "records": [
+  {
+   "eps": 4.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "add_short",
+   "seed": 0,
+   "rel_l2": 0.836964017991655,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 0.2
+  },
+  {
+   "eps": 4.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "add_long",
+   "seed": 0,
+   "rel_l2": 0.1293698413685109,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 6.2
+  },
+  {
+   "eps": 4.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "alt_short",
+   "seed": 0,
+   "rel_l2": 0.7988117144320395,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 0.7
+  },
+  {
+   "eps": 4.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "alt_long",
+   "seed": 0,
+   "rel_l2": 0.09621064635436542,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 27.3
+  },
+  {
+   "eps": 5.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "add_short",
+   "seed": 0,
+   "rel_l2": 0.9884770034732603,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 0.2
+  },
+  {
+   "eps": 5.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "add_long",
+   "seed": 0,
+   "rel_l2": 0.10640737376798601,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 7.4
+  },
+  {
+   "eps": 5.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "alt_short",
+   "seed": 0,
+   "rel_l2": 0.8294937079224578,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 0.6
+  },
+  {
+   "eps": 5.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "alt_long",
+   "seed": 0,
+   "rel_l2": 0.11105199688994721,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 28.3
+  },
+  {
+   "eps": 6.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "add_short",
+   "seed": 0,
+   "rel_l2": 1.1018220535027228,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 0.2
+  },
+  {
+   "eps": 6.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "add_long",
+   "seed": 0,
+   "rel_l2": 0.11057472293350407,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 7.6
+  },
+  {
+   "eps": 6.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "alt_short",
+   "seed": 0,
+   "rel_l2": 0.9116446352815362,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 0.7
+  },
+  {
+   "eps": 6.0,
+   "a": 0.75,
+   "b": 0.75,
+   "arm": "alt_long",
+   "seed": 0,
+   "rel_l2": 0.12973495499090243,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 28.4
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.7,
+   "arm": "add_short",
+   "seed": 0,
+   "rel_l2": 1.1776989653978989,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 0.2
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.7,
+   "arm": "add_long",
+   "seed": 0,
+   "rel_l2": 0.14338820024999263,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 3.3
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.7,
+   "arm": "alt_short",
+   "seed": 0,
+   "rel_l2": 1.4440546050964003,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 0.3
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.7,
+   "arm": "alt_long",
+   "seed": 0,
+   "rel_l2": 0.12868695456125556,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 23.8
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.9,
+   "arm": "add_short",
+   "seed": 0,
+   "rel_l2": 1.0179397621848254,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 0.2
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.9,
+   "arm": "add_long",
+   "seed": 0,
+   "rel_l2": 0.1297011716903668,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 6.5
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.9,
+   "arm": "alt_short",
+   "seed": 0,
+   "rel_l2": 0.8428462348120956,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 0.7
+  },
+  {
+   "eps": 5.5,
+   "a": 0.6,
+   "b": 0.9,
+   "arm": "alt_long",
+   "seed": 0,
+   "rel_l2": 0.1369169935031607,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 28.2
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.7,
+   "arm": "add_short",
+   "seed": 0,
+   "rel_l2": 1.0272645923928205,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 0.2
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.7,
+   "arm": "add_long",
+   "seed": 0,
+   "rel_l2": 0.11285864202137898,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 6.7
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.7,
+   "arm": "alt_short",
+   "seed": 0,
+   "rel_l2": 0.8726432098503458,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 0.6
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.7,
+   "arm": "alt_long",
+   "seed": 0,
+   "rel_l2": 0.11259875573738459,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 28.1
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.9,
+   "arm": "add_short",
+   "seed": 0,
+   "rel_l2": 0.9175801965742694,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 0.2
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.9,
+   "arm": "add_long",
+   "seed": 0,
+   "rel_l2": 0.09887376058582611,
+   "prior_calls": 1,
+   "residual_calls": 1,
+   "secs": 6.6
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.9,
+   "arm": "alt_short",
+   "seed": 0,
+   "rel_l2": 0.8066032169767369,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 0.6
+  },
+  {
+   "eps": 5.5,
+   "a": 0.8,
+   "b": 0.9,
+   "arm": "alt_long",
+   "seed": 0,
+   "rel_l2": 0.11193863788872468,
+   "prior_calls": 2,
+   "residual_calls": 1,
+   "secs": 29.0
+  }
+ ],
+ "summary": {
+  "add_long": {
+   "rel_l2": {
+    "n": 7,
+    "n_finite": 7,
+    "n_nonfinite": 0,
+    "median": 0.11285864202137898,
+    "iqr": 0.021044458178693812,
+    "mean_finite": 0.11873910180250935,
+    "max_finite": 0.14338820024999263
+   }
+  },
+  "add_short": {
+   "rel_l2": {
+    "n": 7,
+    "n_finite": 7,
+    "n_nonfinite": 0,
+    "median": 1.0179397621848254,
+    "iqr": 0.11151472292400677,
+    "mean_finite": 1.0096780845024933,
+    "max_finite": 1.1776989653978989
+   }
+  },
+  "alt_long": {
+   "rel_l2": {
+    "n": 7,
+    "n_finite": 7,
+    "n_nonfinite": 0,
+    "median": 0.11259875573738459,
+    "iqr": 0.017715637386743047,
+    "mean_finite": 0.11816270570367723,
+    "max_finite": 0.1369169935031607
+   }
+  },
+  "alt_short": {
+   "rel_l2": {
+    "n": 7,
+    "n_finite": 7,
+    "n_nonfinite": 0,
+    "median": 0.8428462348120956,
+    "iqr": 0.0740954601163436,
+    "mean_finite": 0.9294424749102304,
+    "max_finite": 1.4440546050964003
+   }
+  }
+ },
+ "protocol": "dmech.protocol: per-arm construction seed, shared curriculum selector, per-seed records"
+}

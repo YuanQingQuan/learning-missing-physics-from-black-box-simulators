@@ -1,0 +1,3 @@
+# Preserve byte-exact data and result files across platforms.
+# (No end-of-line normalization; the package ships measured data.)
+* -text

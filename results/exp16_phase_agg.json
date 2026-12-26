@@ -1,0 +1,74 @@
+{
+ "pend_A0.5_T300": {
+  "recoverable_cells": 7,
+  "total_cells": 16
+ },
+ "pend_A0.5_T600": {
+  "recoverable_cells": 7,
+  "total_cells": 16
+ },
+ "pend_A1.0_T300": {
+  "recoverable_cells": 7,
+  "total_cells": 16
+ },
+ "pend_A1.0_T600": {
+  "recoverable_cells": 8,
+  "total_cells": 16
+ },
+ "pend_A2.0_T300": {
+  "recoverable_cells": 8,
+  "total_cells": 16
+ },
+ "pend_A2.0_T600": {
+  "recoverable_cells": 8,
+  "total_cells": 16
+ },
+ "selkov_A0.5_T300": {
+  "recoverable_cells": 8,
+  "total_cells": 16
+ },
+ "selkov_A0.5_T600": {
+  "recoverable_cells": 6,
+  "total_cells": 16
+ },
+ "selkov_A1.0_T300": {
+  "recoverable_cells": 3,
+  "total_cells": 16
+ },
+ "selkov_A1.0_T600": {
+  "recoverable_cells": 2,
+  "total_cells": 16
+ },
+ "selkov_A2.0_T300": {
+  "recoverable_cells": 0,
+  "total_cells": 16
+ },
+ "selkov_A2.0_T600": {
+  "recoverable_cells": 0,
+  "total_cells": 16
+ },
+ "dpend_A0.5_T300": {
+  "recoverable_cells": 9,
+  "total_cells": 16
+ },
+ "dpend_A0.5_T600": {
+  "recoverable_cells": 9,
+  "total_cells": 16
+ },
+ "dpend_A1.0_T300": {
+  "recoverable_cells": 10,
+  "total_cells": 16
+ },
+ "dpend_A1.0_T600": {
+  "recoverable_cells": 10,
+  "total_cells": 16
+ },
+ "dpend_A2.0_T300": {
+  "recoverable_cells": 10,
+  "total_cells": 16
+ },
+ "dpend_A2.0_T600": {
+  "recoverable_cells": 9,
+  "total_cells": 16
+ }
+}

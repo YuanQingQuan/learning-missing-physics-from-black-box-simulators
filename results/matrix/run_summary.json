@@ -1,0 +1,142 @@
+{
+ "cells": 15,
+ "ok": 15,
+ "minutes": 17.2,
+ "records": [
+  {
+   "exp": "exp1",
+   "seed": 1,
+   "ok": true,
+   "rc": 0,
+   "secs": 821.0,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp1_s1.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp1_s1.log"
+  },
+  {
+   "exp": "exp1",
+   "seed": 0,
+   "ok": true,
+   "rc": 0,
+   "secs": 822.1,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp1_s0.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp1_s0.log"
+  },
+  {
+   "exp": "exp1",
+   "seed": 2,
+   "ok": true,
+   "rc": 0,
+   "secs": 822.9,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp1_s2.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp1_s2.log"
+  },
+  {
+   "exp": "exp4",
+   "seed": 0,
+   "ok": true,
+   "rc": 0,
+   "secs": 946.3,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp4_s0.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp4_s0.log"
+  },
+  {
+   "exp": "exp4",
+   "seed": 2,
+   "ok": true,
+   "rc": 0,
+   "secs": 946.8,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp4_s2.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp4_s2.log"
+  },
+  {
+   "exp": "exp4",
+   "seed": 1,
+   "ok": true,
+   "rc": 0,
+   "secs": 947.7,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp4_s1.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp4_s1.log"
+  },
+  {
+   "exp": "exp2",
+   "seed": 1,
+   "ok": true,
+   "rc": 0,
+   "secs": 976.0,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp2_s1.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp2_s1.log"
+  },
+  {
+   "exp": "exp2",
+   "seed": 2,
+   "ok": true,
+   "rc": 0,
+   "secs": 977.8,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp2_s2.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp2_s2.log"
+  },
+  {
+   "exp": "exp2",
+   "seed": 0,
+   "ok": true,
+   "rc": 0,
+   "secs": 979.8,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp2_s0.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp2_s0.log"
+  },
+  {
+   "exp": "exp3",
+   "seed": 2,
+   "ok": true,
+   "rc": 0,
+   "secs": 1011.6,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp3_s2.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp3_s2.log"
+  },
+  {
+   "exp": "exp3",
+   "seed": 1,
+   "ok": true,
+   "rc": 0,
+   "secs": 1012.0,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp3_s1.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp3_s1.log"
+  },
+  {
+   "exp": "exp3",
+   "seed": 0,
+   "ok": true,
+   "rc": 0,
+   "secs": 1013.2,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp3_s0.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp3_s0.log"
+  },
+  {
+   "exp": "exp5",
+   "seed": 1,
+   "ok": true,
+   "rc": 0,
+   "secs": 202.2,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp5_s1.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp5_s1.log"
+  },
+  {
+   "exp": "exp5",
+   "seed": 2,
+   "ok": true,
+   "rc": 0,
+   "secs": 206.8,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp5_s2.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp5_s2.log"
+  },
+  {
+   "exp": "exp5",
+   "seed": 0,
+   "ok": true,
+   "rc": 0,
+   "secs": 210.2,
+   "out": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp5_s0.json",
+   "log": "E:\\01-\u5b66\u672f\u7814\u7a76\\\u8c46\u5305RL\\dsc_clean\\results\\matrix\\exp5_s0.log"
+  }
+ ]
+}

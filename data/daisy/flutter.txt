@@ -1,0 +1,34 @@
+Contributed by:
+	Favoreel
+	KULeuven
+	Departement Electrotechniek ESAT/SISTA
+	Kardinaal Mercierlaan 94
+	B-3001 Leuven
+	Belgium
+	wouter.favoreel@esat.kuleuven.ac.be
+Description:
+	Wing flutter data. Due to industrial secrecy agreements we are
+	not allowed to reveal more details. Important to know is that
+	the input is highly colored.
+Sampling:
+Number:
+	1024
+Inputs:
+	u: 
+Outputs:
+	y: 
+References:
+ 
+Feron E., Brenner M., Paduano J. and Turevskiy A.. "Time-frequency
+analysis for transfer function estimation and application to flutter
+clearance", in AIAA J. on Guidance, Control & Dynamics, vol. 21,
+no. 3, pp. 375-382, May-June, 1998.
+
+Properties:
+Columns:
+	Column 1: input u
+	Column 2: output y
+Category:
+	mechanical systems
+Where:
+

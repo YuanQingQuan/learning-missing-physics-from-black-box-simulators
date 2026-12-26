@@ -1,0 +1,13 @@
+[
+ {
+  "system": "pendulum",
+  "seed": 0,
+  "grad_through": false,
+  "H": 200,
+  "rel_l2_base": 1.563361617502757,
+  "rel_l2": 0.02008360365841137,
+  "train_secs": 80.2,
+  "protocol": "matched init/batches; only grad_through differs",
+  "gpu": false
+ }
+]
